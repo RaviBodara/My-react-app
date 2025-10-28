@@ -1,8 +1,9 @@
 {
   "name": "my-react-app",
-  "version": "1.0.0",
-  "description": "A simple React static website",
+   "version": "1.0.0",
+  "description": "Attractive Portfolio Website",
   "main": "src/index.js",
+  "homepage": ".",
   "scripts": {
     "dev": "react-scripts start",
     "build": "react-scripts build",
